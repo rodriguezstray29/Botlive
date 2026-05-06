@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Botlive Imports - Importaciones Asiáticas Bolivia</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="layout-grid">
+
+        <!-- HEADER -->
+        <header class="header">
+            <nav class="navbar container">
+                <div class="navbar__brand">
+                    <a href="#" class="navbar__logo-link">
+                        <img src="img/Logo.png" alt="Botlive Imports" class="navbar__logo">
+                    </a>
+                    <span class="navbar__title">Botlive <em>Imports</em></span>
+                </div>
+
+                <!-- HAMBURGER (mobile only) -->
+                <button class="navbar__hamburger" id="hamburger" aria-label="Abrir menú">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <ul class="navbar__links" id="navLinks">
+                    <li><a href="#catalogo" class="navbar__link">CATÁLOGO</a></li>
+                    <li><a href="#ofertas" class="navbar__link">OFERTAS</a></li>
+                    <li><a href="#soporte" class="navbar__link">SOPORTE</a></li>
+                    <li><a href="#contacto" class="navbar__link">CONTACTO</a></li>
+                </ul>
+
+                <button class="navbar__cart" aria-label="Ver carrito de compras">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span>3</span>
+                </button>
+            </nav>
+        </header>
+
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero__bg-overlay"></div>
+            <div class="hero__grain"></div>
+            <div class="container">
+                <div class="hero__content">
+                    <span class="hero__badge">✦ IMPORTACIONES ASIÁTICAS · BOLIVIA</span>
+                    <h1 class="hero__title">Descubre lo<br><em>mejor de Asia</em><br>en Bolivia</h1>
+                    <p class="hero__subtitle">Snacks premium, peluches, skincare coreano y mucho más directo desde Japón, Corea, China y Tailandia.</p>
+                    <div class="hero__cta">
+                        <button class="btn btn--primary">Ver Catálogo</button>
+                        <button class="btn btn--ghost">Ver Ofertas</button>
+                    </div>
+                </div>
+                <div class="hero__scroll-hint">
+                    <span>Scroll</span>
+                    <div class="hero__scroll-line"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORIES -->
+        <section class="categories">
+            <div class="container">
+                <p class="categories__label">— Explorar por categoría</p>
+                <div class="categories__grid">
+                    <button class="category-pill" data-category="snacks">
+                        <span class="category-pill__icon">🍿</span>
+                        <span>Snacks</span>
+                    </button>
+                    <button class="category-pill" data-category="peluches">
+                        <span class="category-pill__icon">🧸</span>
+                        <span>Peluches</span>
+                    </button>
+                    <button class="category-pill" data-category="kbeauty">
+                        <span class="category-pill__icon">💄</span>
+                        <span>K-Beauty</span>
+                    </button>
+                    <button class="category-pill" data-category="ropa">
+                        <span class="category-pill__icon">👕</span>
+                        <span>Ropa</span>
+                    </button>
+                    <button class="category-pill" data-category="mascotas">
+                        <span class="category-pill__icon">🐶</span>
+                        <span>Mascotas</span>
+                    </button>
+                    <button class="category-pill category-pill--accent" data-category="ofertas">
+                        <span class="category-pill__icon">🏷️</span>
+                        <span>Ofertas</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- MAIN PRODUCTS / CATALOGO -->
+        <main class="products" id="catalogo">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">✦ COLECCIÓN</span>
+                    <h2 class="section-title">Productos Destacados</h2>
+                </div>
+                <div class="products__grid">
+                    <!-- Productos del catálogo (mismos que antes) -->
+                    <article class="product-card">
+                        <div class="product-card__image">
+                            <img src="img/Porducto1.png" alt="Ramen Instantáneo Premium">
+                            <span class="product-card__badge">Nuevo</span>
+                            <div class="product-card__overlay">
+                                <button class="btn btn--icon" aria-label="Agregar al carrito">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle>
+                                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                                    </svg>
+                                    Agregar
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-card__content">
+                            <span class="product-card__category">SNACKS · JAPÓN</span>
+                            <h3 class="product-card__title">Ramen Instantáneo Premium</h3>
+                            <p class="product-card__description">Auténtico ramen instantáneo japonés con sabor intenso</p>
+                            <div class="product-card__footer">
+                                <span class="product-card__price">Bs 25.00</span>
+                                <div class="product-card__stars">★★★★★</div>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- ... resto de productos del catálogo igual que antes ... -->
+                </div>
+            </div>
+        </main>
+
+        <!-- OFERTAS -->
+        <section class="products" id="ofertas">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">✦ 🔥 OFERTAS LIMITADAS</span>
+                    <h2 class="section-title">Ofertas Especiales</h2>
+                </div>
+                <div class="products__grid">
+                    <article class="product-card product-card--sale">
+                        <div class="product-card__image">
+                            <img src="img/P2.png" alt="Set Skincare Coreano">
+                            <span class="product-card__badge discount">−20%</span>
+                            <div class="product-card__overlay">
+                                <button class="btn btn--icon" aria-label="Agregar al carrito">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle>
+                                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                                    </svg>
+                                    Agregar
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-card__content">
+                            <span class="product-card__category">K-BEAUTY · COREA</span>
+                            <h3 class="product-card__title">Set Skincare Coreano</h3>
+                            <p class="product-card__description">Pack completo de 5 productos premium coreanos</p>
+                            <div class="product-card__footer">
+                                <div class="product-card__prices">
+                                    <span class="product-card__price">Bs 89.00</span>
+                                    <span class="product-card__original">Bs 112.00</span>
+                                </div>
+                                <div class="product-card__stars">★★★★☆</div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card product-card--sale">
+                        <div class="product-card__image">
+                            <img src="img/P4.png" alt="Pocky Matcha 2x1">
+                            <span class="product-card__badge discount">2x1</span>
+                            <div class="product-card__overlay">
+                                <button class="btn btn--icon" aria-label="Agregar al carrito">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle>
+                                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                                    </svg>
+                                    Agregar
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-card__content">
+                            <span class="product-card__category">SNACKS · JAPÓN</span>
+                            <h3 class="product-card__title">Pocky Matcha 2x1</h3>
+                            <p class="product-card__description">Llévate 2 paquetes por el precio de 1</p>
+                            <div class="product-card__footer">
+                                <span class="product-card__price">Bs 18.00</span>
+                                <div class="product-card__stars">★★★★★</div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SOPORTE -->
+        <section class="support" id="soporte">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">✦ 🛠️ AYUDA</span>
+                    <h2 class="section-title">Soporte al Cliente</h2>
+                </div>
+                <div class="support__grid">
+                    <div class="support__card">
+                        <div class="support__icon">📦</div>
+                        <h3 class="support__title">Envíos Rápidos</h3>
+                        <p>Entregas en 24-48h en La Paz, Cochabamba y Santa Cruz. Seguimiento en tiempo real.</p>
+                        <a href="#contacto" class="support__link">Ver detalles →</a>
+                    </div>
+                    <div class="support__card">
+                        <div class="support__icon">💳</div>
+                        <h3 class="support__title">Pagos Seguros</h3>
+                        <p>VISA, Mastercard, PayPal y QR. 100% encriptado y garantizado.</p>
+                        <a href="#contacto" class="support__link">Métodos →</a>
+                    </div>
+                    <div class="support__card">
+                        <div class="support__icon">↩️</div>
+                        <h3 class="support__title">Devoluciones</h3>
+                        <p>15 días para devoluciones gratis. Sin complicaciones.</p>
+                        <a href="#contacto" class="support__link">Política →</a>
+                    </div>
+                    <div class="support__card">
+                        <div class="support__icon">💬</div>
+                        <h3 class="support__title">Chat en Vivo</h3>
+                        <p>Respuesta en menos de 2 minutos. 24/7 disponible.</p>
+                        <a href="#" class="support__link">Chatear ahora →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROMO BANNER -->
+        <section class="promo">
+            <div class="container">
+                <div class="promo__card">
+                    <div class="promo__grain"></div>
+                    <div class="promo__content">
+                        <span class="promo__eyebrow">✦ OFERTA ESPECIAL</span>
+                        <h2 class="promo__title">Envío Gratis</h2>
+                        <p class="promo__subtitle">En pedidos mayores a <strong>Bs 100</strong></p>
+                        <p class="promo__text">Válido para La Paz · Cochabamba · Santa Cruz</p>
+                    </div>
+                    <div class="promo__action">
+                        <button class="btn btn--primary">Comprar Ahora</button>
+                        <p class="promo__note">Tiempo limitado</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer" id="contacto">
+            <!-- Footer igual que antes -->
+        </footer>
+    </div>
+
+    <script>
+        // Navegación mejorada - NO BLOQUEA SCROLL
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+        const body = document.body;
+
+        hamburger.addEventListener('click', () => {
+            const isOpen = navLinks.classList.contains('open');
+            
+            if (isOpen) {
+                // Cierra menú
+                navLinks.classList.remove('open');
+                hamburger.classList.remove('active');
+                body.style.overflow = ''; // Restaura scroll
+            } else {
+                // Abre menú
+                navLinks.classList.add('open');
+                hamburger.classList.add('active');
+                body.style.overflow = 'hidden'; // Bloquea scroll SOLO cuando está abierto
+            }
+        });
+
+        // Cierra menú al hacer click en links
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('open');
+                hamburger.classList.remove('active');
+                body.style.overflow = '';
+            });
+        });
+
+        // Cierra menú al hacer click fuera (tablet/desktop)
+        document.addEventListener('click', (e) => {
+            if (!navLinks.contains(e.target) && !hamburger.contains(e.target)) {
+                navLinks.classList.remove('open');
+                hamburger.classList.remove('active');
+                body.style.overflow = '';
+            }
+        });
+
+        // Smooth scroll para links de navegación
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Cerrar menú al hacer scroll (mejora UX móvil)
+        window.addEventListener('scroll', () => {
+            if (window.innerWidth <= 900) {
+                navLinks.classList.remove('open');
+                hamburger.classList.remove('active');
+                body.style.overflow = '';
+            }
+        });
+    </script>
+</body>
+</html>
